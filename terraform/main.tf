@@ -7,9 +7,9 @@ terraform {
   }
 }
 
-# everything is built in Mumbai; the tag helps me find it in the bill
+# resources are created in Sydney (ap-southeast-2); the tag identifies them in the bill
 provider "aws" {
-  region = "ap-south-1"
+  region = "ap-southeast-2"
   default_tags {
     tags = { Project = "flashpulse" }
   }
