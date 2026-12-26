@@ -1,0 +1,11 @@
+# local MySQL and Redis for development only
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: pw
+      MYSQL_DATABASE: flashpulse
+    ports: ["3306:3306"]
+  cache:
+    image: redis:7
+    ports: ["6379:6379"]
